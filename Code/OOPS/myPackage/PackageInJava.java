@@ -1,0 +1,9 @@
+package myPackage;//user defined package
+import java.util.Scanner;//inbulit util packaes , sub-packages ,....
+
+public class PackageInJava {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+    }
+}
